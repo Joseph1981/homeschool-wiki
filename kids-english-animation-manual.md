@@ -14,9 +14,9 @@ tags:
   - soul-cinema
   - claude-code
   - english-education
-  - 샤론
-  - 에린
-  - 아론
+  - child1
+  - child2
+  - child3
 ---
 
 # 아이들 영어교육 애니메이션 제작 메뉴얼
@@ -64,7 +64,7 @@ tags:
 
 각 아이의 학습 레벨과 관심사에 맞는 **애니메이션 스타일**을 고정한다.
 
-### 🟣 샤론 (만9세, 초3) — Narrative Track
+### 🟣 Child1 (만9세, 초3) — Narrative Track
 
 | 항목 | 내용 |
 |------|------|
@@ -74,17 +74,17 @@ tags:
 | 활용 예 | "A Morning at MooMoo Ranch" — 기상→우유 배달→영어 인사 |
 | Soul Cinema 프롬프트 기반 | `2D French graphic novel style, young girl on a farm with a jersey cow, warm morning light` |
 
-### 🔵 에린 (만9세, 쌍둥이) — Independent Drill Track
+### 🔵 Child2 (만9세, 쌍둥이) — Independent Drill Track
 
 | 항목 | 내용 |
 |------|------|
 | 권장 스타일 | Chibi, paper cutout, bright flat design |
 | 씬 길이 | 10-15초 (단어 반복 루프) |
-| 캐릭터 | 에린 대역 chibi 캐릭터 (비교 금지 — 샤론과 다른 디자인) |
+| 캐릭터 | Child2 대역 chibi 캐릭터 (비교 금지 — Child1과 다른 디자인) |
 | 활용 예 | Vocab 카드 애니메이션 "COW → chibi cow jumps" |
 | Soul Cinema 프롬프트 기반 | `chibi style, cute girl character, bright colors, farm vocabulary flashcard` |
 
-### 🟠 아론 (만7세, 초1) — Phonics Visual Track
+### 🟠 Child3 (만7세, 초1) — Phonics Visual Track
 
 | 항목 | 내용 |
 |------|------|
@@ -107,7 +107,7 @@ tags:
 Soul Cinema 프롬프트 공식:
 [스타일 키워드], [캐릭터 설명], [배경/환경], [감정/동작]
 
-예시 (아론용):
+예시 (Child3용):
 "claymation style, cute 7-year-old boy, colorful farm background, laughing and pointing at a cow"
 ```
 
@@ -156,13 +156,13 @@ Soul Cinema 프롬프트 공식:
 자막: [영어 단어/문장 표시 방식]
 ```
 
-**샘플 (아론, B 파닉스)**:
+**샘플 (Child3, B 파닉스)**:
 
 ```
-씬: 아론 chibi가 뛰어서 들어옴. 큰 B 글자 블록이 땅에 있음.
+씬: Child3 chibi가 뛰어서 들어옴. 큰 B 글자 블록이 땅에 있음.
     황소(BULL)가 블록 옆에서 나타나며 "B!" 하고 외침.
-    아론이 황소 코를 만지며 "B is for BULL" 따라말함.
-    황소와 아론이 함께 웃으며 씬 끝.
+    Child3이 황소 코를 만지며 "B is for BULL" 따라말함.
+    황소와 Child3이 함께 웃으며 씬 끝.
 자막: 하단 중앙 크게 "B = BULL" (빨간 글씨)
 ```
 
@@ -297,7 +297,7 @@ Soul Cinema 기반:
 
 ```
 씬 구조: 두 캐릭터 → 말풍선 대화 → 따라말하기 pause
-예: 샤론 캐릭터 + 외국인 방문객
+예: Child1 캐릭터 + 외국인 방문객
 
 Soul Cinema 기반:
 "[스타일], two characters facing each other,
@@ -360,7 +360,7 @@ Soul Cinema 기반 (실제 사진 업로드 활용):
 
 **처음 시작할 때 한 번만 하면 되는 것**:
 
-- [ ] 아이별 캐릭터 키프레임 1장씩 생성 + 저장 (`~/Pictures/MooMoo/english-refs/sharon_char.png` 등)
+- [ ] 아이별 캐릭터 키프레임 1장씩 생성 + 저장 (`~/Pictures/MooMoo/english-refs/child1_char.png` 등)
 - [ ] 목장 소품 Prop Sheet 생성 (우유병, 소, 건초, 단어카드 등)
 - [ ] Soul Cinema 계정 크레딧 확인
 - [ ] Higgsfield 계정 설정 (7일 무료 체험 활용)
@@ -390,6 +390,6 @@ Soul Cinema 기반 (실제 사진 업로드 활용):
 
 - [[english-content-factory]] — 전체 영어 콘텐츠 자동화 시스템 (이 메뉴얼의 상위 아키텍처)
 - [[moomoo-academy-architecture]] — 무무아카데미 전체 운영 구조
-- [[profiles/sharon]] · [[profiles/erin]] · [[profiles/aaron]] — 아이별 학습 프로필
+- [[profiles/child1]] · [[profiles/child2]] · [[profiles/child3]] — 아이별 학습 프로필
 - [[subjects/english/README]] — 영어 과목 위키 (주제 매핑)
 - `raw/06-homeschool/ai-animation-workflow-adil-higgsfield.md` — 원본 소스

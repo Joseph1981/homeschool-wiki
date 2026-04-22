@@ -2,7 +2,7 @@
 title: English Content Factory — Auto-generating personalized English curriculum with Claude Code + Higgsfield
 domain: 06-homeschool
 type: analysis
-audience: Richard (Ark Academy) & JP homeschool
+audience: homeschool educators
 created: 2026-04-14
 updated: 2026-04-14
 sources:
@@ -14,7 +14,7 @@ tags:
   - higgsfield
   - claude-code
   - automation
-  - ark-academy
+  - micro-school
 share_link: https://share.note.sx/apeaz9vw#Omckj6Oxbnlje9vN4S8i7fdWJaQtk0CLuKYVqnIZxcA
 share_updated: 2026-04-14T14:59:46+09:00
 ---
@@ -66,8 +66,8 @@ The teacher types natural language; Claude Code unpacks the full workflow.
 
 ```
 "This week's topic: farm animals. Make a package for each learner at their level."
-"Aaron needs more phonics practice on letter B. 10-minute set."
-"Sharon's writing assignment: introduce our ranch, plus pronunciation check video."
+"Child3 needs more phonics practice on letter B. 10-minute set."
+"Child1's writing assignment: introduce our ranch, plus pronunciation check video."
 "Weekend challenge: foreign-visitor role-play script, one part per learner with video prompts."
 ```
 
@@ -166,7 +166,7 @@ Generic English curricula teach "apple, orange, book." But if a learner lives on
 
 Feed real photos into Higgsfield `/soul` as reference images, and the generated flashcards show **their world**, not a stock illustration. Learning transfer accelerates because the vocabulary attaches to lived memory.
 
-**For Ark Academy**: swap the anchor. If learners live near a harbor, it's "boat, net, tide, sail." If they're in a maker-space context, it's "solder, circuit, chassis, firmware." The architecture is agnostic; the anchor is local.
+**For other schools**: swap the anchor. If learners live near a harbor, it's "boat, net, tide, sail." If they're in a maker-space context, it's "solder, circuit, chassis, firmware." The architecture is agnostic; the anchor is local.
 
 ---
 
@@ -249,10 +249,10 @@ Swap the subject-area wiki page; the engine is unchanged.
 
 ---
 
-## 12. For Ark Academy specifically — adaptation notes
+## 12. For micro-schools — adaptation notes
 
-Suggested starter path for Richard's context:
-1. **Decide the anchor**: what's the lived context of Ark Academy learners? Urban? Nature? Faith-centered? Maker?
+Suggested starter path for your context:
+1. **Decide the anchor**: what's the lived context of your learners? Urban? Nature? Faith-centered? Maker?
 2. **Profile 3 learners first**: pick 3 with the widest level spread. Write profiles in markdown (10 min each).
 3. **Pick 1 subject, 1 topic**: run the factory for a single week. See the output, iterate.
 4. **Decide your delivery channel**: email? LMS? printouts? iPads? The factory adapts.
@@ -280,4 +280,4 @@ That's the architecture.
 
 ---
 
-*Written by JP (MooMoo Ranch homeschool) for Richard (Ark Academy), 2026-04-14. Adapt freely.*
+*Written for homeschool use, 2026-04-14. Adapt freely.*
